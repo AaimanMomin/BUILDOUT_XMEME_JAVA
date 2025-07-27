@@ -4,9 +4,18 @@
 
 package com.crio.starter;
 
+import io.swagger.v3.oas.annotations.OpenAPIDefinition;
+import io.swagger.v3.oas.annotations.info.Info;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.data.mongodb.config.EnableMongoAuditing;
 
+@OpenAPIDefinition(
+    info = @Info(title = "Meme Sharing API", version = "1.0",
+    description = "APIs for posting and viewing memes")
+)
+
+@EnableMongoAuditing
 @SpringBootApplication
 public class App {
 
